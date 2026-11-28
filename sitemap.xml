@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://AnswerDotAI.github.io/fastanki/schema.html</loc>
+    <lastmod>2026-11-28T21:45:30.757Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AnswerDotAI.github.io/fastanki/collection.html</loc>
+    <lastmod>2026-11-28T21:45:30.946Z</lastmod>
+  </url>
+<url>
+    <loc>https://AnswerDotAI.github.io/fastanki/index.html</loc>
+    <lastmod>2026-11-28T21:45:31.274Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AnswerDotAI.github.io/fastanki/media.html</loc>
+    <lastmod>2026-11-28T21:45:31.286Z</lastmod>
+  </url>
+<url>
+    <loc>https://AnswerDotAI.github.io/fastanki/syncer.html</loc>
+    <lastmod>2026-11-28T21:45:30.806Z</lastmod>
+  </url>
+<url>
+    <loc>https://AnswerDotAI.github.io/fastanki/core.html</loc>
+    <lastmod>2026-11-28T21:45:30.532Z</lastmod>
+  </url>
+</urlset>
