@@ -22,12 +22,11 @@ dev = ['anki', 'pytest', 'pytest-timeout', 'fastcore>=2.1.18', 'apswutils']
 Repository = "https://github.com/AnswerDotAI/fastanki"
 Documentation = "https://AnswerDotAI.github.io/fastanki"
 
-[project.entry-points.nbdev]
-fastanki = "fastanki._modidx:d"
-
 [project.entry-points.pyskills]
 fastanki = "fastanki.skill"
 
+[project.entry-points.fastship]
+fastanki = "fastanki._modidx:d"
 [tool.setuptools.dynamic]
 version = {attr = "fastanki.__version__"}
 
@@ -41,10 +40,17 @@ include = ["fastanki*"]
 testpaths = ["tests"]
 addopts = "-p timeout"
 
-[tool.nbdev]
-to_meta = ["export"]
-allowed_metadata_keys = ['solveit']
-allowed_cell_metadata_keys = ['solveit_ai']
-
 [tool.chkstyle]
 skip_paths = ["_modidx.py"]
+
+[tool.fastship]
+to-meta = ["export"]
+allowed-metadata-keys = ['solveit']
+allowed-cell-metadata-keys = ['solveit_ai']
+math = "dollars"
+title = "fastanki"
+site-url = "https://AnswerDotAI.github.io/fastanki"
+description = "Python tools for Anki"
+open-graph = true
+twitter-card = true
+toc = true

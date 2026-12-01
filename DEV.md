@@ -4,7 +4,7 @@ fastanki is a pure python implementation of Anki's collection file format and th
 
 ## Layout
 
-This is an nbdev project. The notebooks in `nbs/` are the source of truth, and `nbdev-export` generates the modules in `fastanki/` from them. Don't edit the `.py` files. Each notebook mixes implementation, tests, and explanation, so the notebooks are also the detailed documentation for each layer.
+This is a fastship project. The notebooks in `ship/` are the source of truth, and `ship-export` generates the modules in `fastanki/` from them. Don't edit the `.py` files. Each notebook mixes implementation, tests, and explanation, so the notebooks are also the detailed documentation for each layer.
 
 - `00_schema.ipynb` (`schema.py`): the sqlite file format. Schema 18 DDL, the `unicase` collation, timestamps and id allocation, the default deck and deck config, the Basic and Cloze notetypes, and `create_collection`.
 - `01_collection.ipynb` (`collection.py`): the `Collection` class. Notes, cards, decks, card generation, search, due counts, and the checksum, guid, and HTML stripping utilities Anki uses to fingerprint notes.
