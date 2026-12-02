@@ -38,7 +38,7 @@ The `anki` package is a dev dependency and the tests use it as a reference imple
 
 `tests/test_sync.py` covers sync end to end without touching the real AnkiWeb. The `anki` wheel includes AnkiWeb's protocol front end (media endpoints included), so `start_sync_server` in `syncer.py` launches `python -m anki.syncserver` on a free port; the pytest fixture and the notebooks' story cells both use it. Our client uploads, Anki logs in as a second client and verifies every note, tag, and deck, then edits and deletes and syncs the deltas back, and the same happens in reverse. Media gets the same treatment: bytes round-trip through Anki's media sync in both directions, deletions and same-name conflicts propagate, batching is exercised past the 25-file zip limit, and a count-check failure recovers. `pytest-timeout` bounds the whole run.
 
-Run `pytest` for the sync test and `nbdev-test` for the notebooks. Cells that need a server process or AnkiWeb credentials are marked `eval: false` so CI and doc builds skip them, and no committed cell contains real credentials.
+Run `ship-test` (runs notebooks and pytest, or `pytest` alone for the sync test). Cells that need a server process or AnkiWeb credentials are marked `eval: false` so CI and doc builds skip them, and no committed cell contains real credentials.
 
 ## Gotchas and Anki internals
 
